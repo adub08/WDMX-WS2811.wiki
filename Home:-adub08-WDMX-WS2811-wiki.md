@@ -1,8 +1,12 @@
 This is the project home for the WDMX WS2811 controller. 
-It's primarily designed for use as a wearable controller. My current ardunio IDE based software makes use of lib_dmx and FastLED libraries . It could in theory be used to support non standard DMX protocols such as DMX1000K and other non-standard, high channel count protocols. 
+It's primarily designed for use as a wearable controller. My current software for it is ardunio IDE based, and makes use of the lib_dmx and FastLED libraries . It could in theory be used to support non standard DMX protocols such as DMX1000K and other non-standard, high channel count protocols. 
+Photos of use: [Here](http://alex.woodnet.net.au/set-electrics-2/)
+
+![Hardware Pinout](http://alex.woodnet.net.au/wp-content/gallery/stage_electrics/pinout.png)
+![Board Dimensions](http://alex.woodnet.net.au/wp-content/gallery/stage_electrics/board.png)
 Hardware Specs: 
-* * • Industry Standard wireless solution’s W-DMX header (compatible with internal or external antenna Nano boards & 2.4 or 5.8ghz) 
-* * • Standard WS2811 digital LEDs (and software upgradable to almost any NRZ [non-return-to-zero] digital LED protocol) • 5v or 7-24v DC input 
+*  Industry Standard wireless solution’s W-DMX header (compatible with internal or external antenna Nano boards & 2.4 or 5.8ghz) 
+*  Standard WS2811 digital LEDs (and software upgradable to almost any NRZ [non-return-to-zero] digital LED protocol) • 5v or 7-24v DC input 
 *  Battery voltage check mode 
 *  Wired DMX input option 
 *  Internal Temperature sensor 
@@ -10,3 +14,4 @@ Hardware Specs:
 *  Full SPI integration with the WDMX module (Not implemented in software) 
 *  3 General Purpose digital I/O pins (2 interrupt compatible) with integrated hardware pull-ups & 1 ADC input pin. 
 *  2 LED headers (1 of which connects directly to the WDMX module)
+
