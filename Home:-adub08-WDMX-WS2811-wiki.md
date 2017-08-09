@@ -15,3 +15,5 @@ Hardware Specs:
 *  3 General Purpose digital I/O pins (2 interrupt compatible) with integrated hardware pull-ups & 1 ADC input pin. 
 *  2 LED headers (1 of which connects directly to the WDMX module)
 
+Refer to Projects for Improvements to be made. 
+
